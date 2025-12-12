@@ -1,0 +1,7 @@
+{
+  "name": "ShaktiCommunity",
+  "description": "A modern, minimalist community platform tailored for the Indian ecosystem, featuring real-time chats, incubators, and event management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
